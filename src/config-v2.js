@@ -6,9 +6,9 @@ export const weddingConfig = {
     "passwordProtected": false
   },
   "couple": {
-    "brideName": "Chhavi Garg",
+    "brideName": "Chhavi",
     "brideParents": "",
-    "groomName": "Shubham Mittal",
+    "groomName": "Shubham",
     "groomParents": "",
     "monogram": "S · C",
     "groomFirst": true
