@@ -2,164 +2,243 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="theme-color" content="#0b0704" />
-    <meta name="description" content="Cocktail Evening invitation for Shubham Mittal and Chhavi Garg." />
-    <title>Shubham &amp; Chhavi | Cocktail Evening · Gilded Hall</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Shubham &amp; Chhavi — Cocktail Evening</title>
+    <meta
+      name="description"
+      content="Cocktail Evening invitation for Shubham Mittal and Chhavi Garg."
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&family=Marcellus&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&family=Marcellus&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./cocktail.css" />
   </head>
   <body class="is-locked">
-    <div class="cursor-aura" id="cursor-aura" aria-hidden="true"></div>
+    <main class="gh-main">
+      <!-- Cursor Aura -->
+      <div class="cursor-aura" id="cursor-aura" aria-hidden="true"></div>
 
-    <!-- Floating Navigation & Audio Controls -->
-    <a class="pill-nav pill-nav--left" href="../" aria-label="Back to main wedding invitation">← Wedding Invite</a>
-    <button class="pill-nav pill-nav--right" id="music-toggle" type="button" aria-label="Toggle music">
-      <span class="pill-nav__dot" aria-hidden="true">♪</span>
-      <span id="music-label">Sound</span>
-    </button>
+      <!-- Back to Main Wedding Invite -->
+      <a class="gh-back-pill press" href="../" aria-label="Back to main wedding invitation">
+        ← Wedding Invite
+      </a>
 
-    <audio id="bg-music" src="../assets/audio/music.mp3" preload="auto" loop></audio>
-
-    <!-- Gilded Curtain Opening Gate -->
-    <div class="gate" id="opening-gate" role="dialog" aria-modal="true" aria-label="Open cocktail invitation">
-      <div class="gate__backdrop" aria-hidden="true"></div>
-      <div class="gate__rain" id="light-rain" aria-hidden="true"></div>
-      <div class="gate__arch" aria-hidden="true"></div>
-
-      <div class="gate__content">
-        <p class="gate__eyebrow">Shubh Vivah · Cocktail Evening</p>
-        <div class="gate__monogram" aria-hidden="true">S &amp; C</div>
-        <h1 class="gate__names">
-          <span>Shubham Mittal</span>
-          <em>&amp;</em>
-          <span>Chhavi Garg</span>
-        </h1>
-        <p class="gate__subtitle" id="gate-date-label">Date &amp; Venue To Be Announced</p>
-        <button class="gate__cta" id="open-btn" type="button">
-          <span>Tap To Open</span>
+      <!-- Experience Rail (shown after opening videos finish) -->
+      <nav class="experience-rail" id="experience-rail" aria-label="Invitation sections" hidden>
+        <span class="experience-rail__track" aria-hidden="true"><span id="rail-progress"></span></span>
+        <button type="button" class="is-active" data-scroll="#story" aria-label="Go to Story">
+          <span>Story</span><i></i>
         </button>
+        <button type="button" data-scroll="#celebrations" aria-label="Go to Evening">
+          <span>Evening</span><i></i>
+        </button>
+        <button type="button" data-scroll="#venue" aria-label="Go to Venue">
+          <span>Venue</span><i></i>
+        </button>
+      </nav>
+
+      <!-- Cover Gate (Original Gilded Hall Cover + Light Rain) -->
+      <div class="gh-cover" id="cover-gate" aria-hidden="false">
+        <img
+          src="../assets/cocktail/cover.png"
+          alt="Cocktail Evening Invitation Cover"
+          class="gh-cover__img"
+          fetchpriority="high"
+        />
+        <div class="gh-cover__vignette" aria-hidden="true"></div>
+        <div class="gh-rain" id="cover-rain" aria-hidden="true"></div>
+        <div class="gh-cover__cta-wrap">
+          <button type="button" id="open-cover-btn" class="gh-tap-btn press">
+            <span class="gh-tap-btn__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>
+            </span>
+            <span class="gh-tap-btn__label">Tap To Open</span>
+          </button>
+        </div>
       </div>
-    </div>
 
-    <!-- Main Content -->
-    <main class="page" id="cocktail-app">
-      <!-- Hero -->
-      <section class="hero" id="top">
-        <div class="hero__glow" aria-hidden="true"></div>
-        <div class="hero__frame reveal">
-          <div class="arch-ornament" aria-hidden="true">
-            <svg viewBox="0 0 240 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M12 52C52 52 76 12 120 12C164 12 188 52 228 52" stroke="url(#gGold)" stroke-width="1.2" />
-              <path d="M36 52C68 52 88 24 120 24C152 24 172 52 204 52" stroke="url(#gGold)" stroke-width="0.7" stroke-opacity="0.65" />
-              <circle cx="120" cy="12" r="3" fill="#f1d69c" />
-              <path d="M120 2L123 8L120 14L117 8Z" fill="#d8b26e" />
-              <defs>
-                <linearGradient id="gGold" x1="12" y1="32" x2="228" y2="32" gradientUnits="userSpaceOnUse">
-                  <stop stop-color="#8e6a32" stop-opacity="0.1" />
-                  <stop offset="0.5" stop-color="#f1d69c" />
-                  <stop offset="1" stop-color="#8e6a32" stop-opacity="0.1" />
-                </linearGradient>
-              </defs>
-            </svg>
-          </div>
-          <p class="kicker">An Evening of Cheers &amp; Golden Lights</p>
-          <p class="pre-title">Together with their families, invite you to the</p>
-          <h2 class="event-heading gold-text">Cocktail Evening</h2>
-          <div class="couple-lockup">
-            <span>Shubham Mittal</span>
-            <span class="couple-lockup__amp">&amp;</span>
-            <span>Chhavi Garg</span>
-          </div>
-          <div class="rule-gold"></div>
-          <p class="hero__meta" id="hero-date">Date &amp; Time To Be Announced</p>
-          <p class="hero__venue" id="hero-venue">Venue To Be Announced</p>
-          <a class="scroll-hint" href="#evening" aria-label="Scroll to cocktail details">
-            <span>Scroll</span>
-            <i></i>
-          </a>
+      <!-- Hero Section (Hall backdrop + Intro & Couple Videos + Overlay Title) -->
+      <section class="gh-hero">
+        <img
+          src="../assets/cocktail/hall.png"
+          alt="Golden reception hall with illuminated arches, ivory floral pillars and cascading light"
+          fetchpriority="high"
+          class="gh-hero__hall"
+        />
+
+        <video
+          id="couple-video"
+          src="../assets/cocktail/couple.mp4"
+          playsinline
+          preload="auto"
+          class="gh-hero__video gh-hero__video--couple"
+        ></video>
+        <video
+          id="intro-video"
+          src="../assets/cocktail/intro.mp4"
+          playsinline
+          preload="auto"
+          class="gh-hero__video gh-hero__video--intro"
+        ></video>
+
+        <!-- Sound & Skip Controls during video -->
+        <div class="gh-video-controls" id="video-controls" hidden>
+          <button type="button" id="mute-btn" class="gh-ctrl-btn press" aria-label="Toggle video sound">
+            <span id="mute-icon">🔊</span>
+          </button>
+          <button type="button" id="skip-btn" class="gh-skip-btn press">
+            <span>Skip</span>
+            <span>▶▶</span>
+          </button>
         </div>
-      </section>
 
-      <!-- Narrative -->
-      <section class="section reveal" id="evening">
-        <div class="container container--narrow">
-          <p class="kicker">The Toast</p>
-          <h2 class="section-title gold-text">Under the Gilded Lights</h2>
-          <p class="lead">
-            Raise a glass with us as the music rises, the lights shimmer, and two families come together for an
-            unforgettable night of warmth, laughter, and celebration before the wedding day.
+        <!-- Hero Names & Title Overlay (appears on couple/content stage) -->
+        <div class="gh-hero__overlay" id="hero-overlay">
+          <p class="gh-hero__kicker reveal" style="transition-delay: 300ms">Cocktail Evening</p>
+          <h1 class="gh-hero__names gold-text reveal" style="transition-delay: 900ms">
+            Shubham
+            <span>&amp;</span>
+            Chhavi
+          </h1>
+          <div class="reveal" style="transition-delay: 1200ms">
+            <img src="../assets/cocktail/divider.png" alt="" aria-hidden="true" class="gh-divider" style="width: 200px" />
+            <p class="gh-hero__date" id="hero-short-date">Date To Be Announced</p>
+          </div>
+          <p class="gh-hero__invite-line reveal" style="transition-delay: 1500ms">
+            Together with their families, request the pleasure of your company for an evening of music, toasts, and celebration
           </p>
         </div>
+
+        <div class="gh-hero__bottom-glow" aria-hidden="true"></div>
       </section>
 
-      <!-- Countdown (auto-displays if dateISO is configured, otherwise shows awaiting notice) -->
-      <section class="section section--tinted reveal" id="countdown-section">
-        <div class="container container--narrow">
-          <p class="kicker" id="countdown-kicker">Countdown</p>
-          <h2 class="section-title gold-text" id="countdown-title">Until the First Toast</h2>
-          <div class="countdown-grid" id="countdown-grid">
-            <div class="countdown-cell"><strong data-unit="days">--</strong><span>Days</span></div>
-            <div class="countdown-cell"><strong data-unit="hours">--</strong><span>Hours</span></div>
-            <div class="countdown-cell"><strong data-unit="minutes">--</strong><span>Minutes</span></div>
-            <div class="countdown-cell"><strong data-unit="seconds">--</strong><span>Seconds</span></div>
-          </div>
-          <p class="tba-note" id="countdown-note">Exact date and timings will be updated shortly.</p>
-        </div>
-      </section>
-
-      <!-- Dress Code & Highlights -->
-      <section class="section reveal" id="attire">
-        <div class="container container--narrow">
-          <p class="kicker">Dress Code</p>
-          <h2 class="section-title gold-text" id="dress-title">Black &amp; Gold Glamour</h2>
-          <p class="lead" id="dress-copy">
-            Cocktail attire, evening gowns, sharp tailored suits, or metallic Indo-western silhouettes — step into
-            the night dressed to shine.
-          </p>
-          <div class="swatches" aria-label="Evening colour palette">
-            <span style="--sw:#0e0a07" title="Obsidian"></span>
-            <span style="--sw:#d8b26e" title="Champagne Gold"></span>
-            <span style="--sw:#8e6a32" title="Antique Bronze"></span>
-            <span style="--sw:#f5e6c8" title="Warm Ivory"></span>
-          </div>
-        </div>
-      </section>
-
-      <!-- Venue & Calendar -->
-      <section class="section section--tinted reveal" id="venue">
-        <div class="container container--narrow">
-          <div class="venue-panel">
-            <p class="kicker">The Venue</p>
-            <h2 class="section-title gold-text" id="venue-name">Venue To Be Announced</h2>
-            <p class="venue-address" id="venue-address">Location &amp; Google Maps directions will be shared soon.</p>
-            <p class="venue-time" id="venue-time">Date &amp; Time To Be Announced</p>
-            <div class="venue-actions" id="venue-actions">
-              <a class="btn btn--gold is-disabled" id="maps-btn" href="#venue" aria-disabled="true">
-                Maps Coming Soon
-              </a>
-              <button class="btn btn--outline" id="ics-btn" type="button" disabled>
-                Calendar Coming Soon
-              </button>
+      <!-- Story & Countdown -->
+      <div id="story">
+        <section class="story-editorial" aria-labelledby="story-and-countdown-title">
+          <div class="story-editorial__copy">
+            <div class="reveal">
+              <p class="section-kicker">An Evening Together</p>
+              <h2 id="story-and-countdown-title">One night of music, toasts &amp; golden light.</h2>
             </div>
+            <div class="story-editorial__prose reveal" style="transition-delay: 120ms">
+              <p>
+                Before the sacred wedding vows, two families and our dearest friends gather under chandeliers and warm
+                amber light to celebrate the beginning of forever.
+              </p>
+              <p>
+                Join Shubham Mittal and Chhavi Garg for cocktails, laughter, and dancing — an evening that would be
+                incomplete without you beside us.
+              </p>
+            </div>
+            <div class="reveal" style="transition-delay: 220ms">
+              <p class="countdown-label">Until the evening begins</p>
+              <div class="editorial-countdown" aria-label="Countdown to the cocktail evening">
+                <div><span data-unit="days">--</span><small>days</small></div>
+                <div><span data-unit="hours">--</span><small>hours</small></div>
+                <div><span data-unit="minutes">--</span><small>minutes</small></div>
+                <div><span data-unit="seconds">--</span><small>seconds</small></div>
+              </div>
+              <p class="story-date" id="story-date-label">Date &amp; Time To Be Announced</p>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Celebrations / Evening Chapters -->
+      <div id="celebrations">
+        <section class="celebrations-editorial" aria-labelledby="celebrations-title">
+          <div class="celebrations-editorial__heading reveal">
+            <p class="section-kicker">The Evening · Three Chapters</p>
+            <h2 id="celebrations-title">Evening flow</h2>
+            <p>Move through the night, from welcome aperitifs to the dance floor.</p>
+          </div>
+
+          <div class="celebration-stage">
+            <div class="celebration-stage__wash" aria-hidden="true"></div>
+            <div class="celebration-stage__content" id="chapter-content">
+              <span class="event-number" id="chapter-num">01</span>
+              <p id="chapter-meta">Evening · Welcome</p>
+              <h3 id="chapter-name">Welcome Toast</h3>
+              <p class="event-note" id="chapter-note">Signature cocktails, warm conversations &amp; golden hour light.</p>
+              <p class="event-venue" id="chapter-venue">Venue To Be Announced</p>
+            </div>
+          </div>
+
+          <div class="celebration-selector" role="tablist" aria-label="Cocktail chapters">
+            <button type="button" role="tab" aria-selected="true" class="is-active" data-chapter="0">
+              <span>01</span>Welcome Toast
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-chapter="1">
+              <span>02</span>Music &amp; Dance
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-chapter="2">
+              <span>03</span>Dinner &amp; Cheers
+            </button>
+          </div>
+        </section>
+      </div>
+
+      <!-- Venue -->
+      <section id="venue" class="gh-venue" aria-labelledby="venue-title">
+        <div class="petal-veil" aria-hidden="true">
+          <img src="../assets/cocktail/petals.png" alt="" />
+        </div>
+        <div class="gh-venue__inner">
+          <div class="reveal">
+            <h3 id="venue-title" class="gh-venue__kicker">The Venue</h3>
+          </div>
+          <div class="reveal" style="transition-delay: 120ms">
+            <p class="gh-venue__name" id="venue-name">Venue To Be Announced</p>
+            <p class="gh-venue__address" id="venue-address">
+              Location details and Google Maps directions will be shared soon.
+            </p>
+            <p class="gh-venue__hint" id="venue-hint">Dress Code · Black &amp; Gold Cocktail Glam</p>
+          </div>
+          <div class="reveal gh-venue__map-wrap" id="venue-map-wrap" style="transition-delay: 220ms" hidden>
+            <iframe
+              id="venue-map-iframe"
+              title="Cocktail venue map"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              class="gh-venue__iframe"
+            ></iframe>
+          </div>
+          <div class="reveal gh-venue__actions" style="transition-delay: 300ms">
+            <a id="maps-link" href="#venue" class="press gh-btn-outline is-disabled" aria-disabled="true">
+              Google Maps Coming Soon
+            </a>
+            <button type="button" id="ics-btn" class="press gh-btn-gold" disabled>
+              Calendar Coming Soon
+            </button>
           </div>
         </div>
       </section>
 
       <!-- Footer -->
-      <footer class="footer reveal">
-        <div class="rule-gold rule-gold--short"></div>
-        <p class="footer__names gold-text">Shubham Mittal &amp; Chhavi Garg</p>
-        <p class="footer__date" id="footer-date">Cocktail Evening · Date TBA</p>
-        <p class="footer__note">With love and anticipation, we await you.</p>
-        <div class="footer__links">
-          <a class="btn btn--outline" href="../">← Main Wedding Invite</a>
-          <a class="btn btn--outline" href="../haldi/">View Haldi Invite →</a>
+      <footer class="gh-footer">
+        <div class="gh-rain" id="footer-rain" aria-hidden="true"></div>
+        <img
+          src="../assets/cocktail/floral.png"
+          alt=""
+          aria-hidden="true"
+          loading="lazy"
+          class="gh-footer__floral"
+        />
+        <div class="gh-footer__inner">
+          <div class="reveal">
+            <img src="../assets/cocktail/divider.png" alt="" aria-hidden="true" class="gh-divider" style="width: 190px" />
+            <p class="gh-footer__names gold-text">Shubham &amp; Chhavi</p>
+            <p class="gh-footer__date" id="footer-short-date">Cocktail Evening · Date TBA</p>
+            <p class="gh-footer__closing">With love and gratitude, we await you.</p>
+            <div class="rule-gold gh-footer__rule"></div>
+          </div>
+          <div class="gh-footer__nav">
+            <a href="../">← Main Wedding Invite</a>
+            <a href="../haldi/">Haldi Invite →</a>
+          </div>
         </div>
       </footer>
     </main>
