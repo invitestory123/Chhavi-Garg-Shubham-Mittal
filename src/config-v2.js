@@ -1,7 +1,7 @@
 export const weddingConfig = {
   "meta": {
     "templateName": "Gulistan",
-    "slug": "chhavi-and-shubham",
+    "slug": "shubham-and-chhavi",
     "language": "en",
     "passwordProtected": false
   },
@@ -10,7 +10,8 @@ export const weddingConfig = {
     "brideParents": "",
     "groomName": "Shubham Mittal",
     "groomParents": "",
-    "monogram": "C · S"
+    "monogram": "S · C",
+    "groomFirst": true
   },
   "copy": {
     "heroKicker": "Together with their families",
@@ -143,7 +144,7 @@ export const weddingConfig = {
   "rsvp": {
     "deadlineIso": "2027-01-25T23:59:59+05:30",
     "endpoint": "",
-    "previewStorageKey": "chhavi-shubham-haldi-rsvps",
+    "previewStorageKey": "shubham-chhavi-haldi-rsvps",
     "mealOptions": [
       "Vegetarian",
       "Non-vegetarian",
