@@ -1,5 +1,10 @@
 (() => {
   function enhance() {
+    const cue = document.querySelector('#scroll-cue');
+    if (cue && !document.querySelector('#welcome')) {
+      const nextSection = document.querySelector('main > section:nth-of-type(2)');
+      if (nextSection?.id) cue.setAttribute('href', `#${nextSection.id}`);
+    }
     const card = document.querySelector('.venue-card');
     if (card && !card.querySelector('.v4-venue-image')) {
       const figure = document.createElement('figure');

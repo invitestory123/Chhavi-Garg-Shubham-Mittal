@@ -153,9 +153,9 @@ export const weddingConfig = {
     ]
   },
   "sections": {
-    "welcome": true,
+    "welcome": false,
     "scratchReveal": true,
-    "gallery": true,
+    "gallery": false,
     "countdown": true,
     "timeline": true,
     "venue": true,
