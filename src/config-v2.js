@@ -53,28 +53,28 @@ export const weddingConfig = {
     "endIsoDateTime": "2027-02-08T16:00:00+05:30"
   },
   "media": {
-    "introVideo": "./assets/video/opening-v3.mp4",
-    "introPoster": "./assets/images/opening-poster-v3.webp",
-    "backgroundMusic": "./assets/audio/music.mp3",
+    "introVideo": "../assets/video/opening-v3.mp4",
+    "introPoster": "../assets/images/opening-poster-v3.webp",
+    "backgroundMusic": "../assets/audio/music.mp3",
     "gallery": [
       {
-        "src": "./assets/gallery/gallery-01-v2.webp",
+        "src": "../assets/gallery/gallery-01-v2.webp",
         "alt": "A soft botanical wedding moment"
       },
       {
-        "src": "./assets/gallery/gallery-02-v2.webp",
+        "src": "../assets/gallery/gallery-02-v2.webp",
         "alt": "Wedding florals and details"
       },
       {
-        "src": "./assets/gallery/gallery-03-v2.webp",
+        "src": "../assets/gallery/gallery-03-v2.webp",
         "alt": "A quiet moment between the couple"
       },
       {
-        "src": "./assets/gallery/gallery-04-v2.webp",
+        "src": "../assets/gallery/gallery-04-v2.webp",
         "alt": "A celebration in the garden"
       },
       {
-        "src": "./assets/gallery/gallery-05-v2.webp",
+        "src": "../assets/gallery/gallery-05-v2.webp",
         "alt": "Elegant wedding décor"
       }
     ]

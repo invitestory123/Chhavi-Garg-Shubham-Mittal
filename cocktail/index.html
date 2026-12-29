@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b0704" />
+    <meta name="description" content="Cocktail Evening invitation for Shubham Mittal and Chhavi Garg." />
+    <title>Shubham &amp; Chhavi | Cocktail Evening · Gilded Hall</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&family=Marcellus&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./cocktail.css" />
+  </head>
+  <body class="is-locked">
+    <div class="cursor-aura" id="cursor-aura" aria-hidden="true"></div>
+
+    <!-- Floating Navigation & Audio Controls -->
+    <a class="pill-nav pill-nav--left" href="../" aria-label="Back to main wedding invitation">← Wedding Invite</a>
+    <button class="pill-nav pill-nav--right" id="music-toggle" type="button" aria-label="Toggle music">
+      <span class="pill-nav__dot" aria-hidden="true">♪</span>
+      <span id="music-label">Sound</span>
+    </button>
+
+    <audio id="bg-music" src="../assets/audio/music.mp3" preload="auto" loop></audio>
+
+    <!-- Gilded Curtain Opening Gate -->
+    <div class="gate" id="opening-gate" role="dialog" aria-modal="true" aria-label="Open cocktail invitation">
+      <div class="gate__backdrop" aria-hidden="true"></div>
+      <div class="gate__rain" id="light-rain" aria-hidden="true"></div>
+      <div class="gate__arch" aria-hidden="true"></div>
+
+      <div class="gate__content">
+        <p class="gate__eyebrow">Shubh Vivah · Cocktail Evening</p>
+        <div class="gate__monogram" aria-hidden="true">S &amp; C</div>
+        <h1 class="gate__names">
+          <span>Shubham Mittal</span>
+          <em>&amp;</em>
+          <span>Chhavi Garg</span>
+        </h1>
+        <p class="gate__subtitle" id="gate-date-label">Date &amp; Venue To Be Announced</p>
+        <button class="gate__cta" id="open-btn" type="button">
+          <span>Tap To Open</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="page" id="cocktail-app">
+      <!-- Hero -->
+      <section class="hero" id="top">
+        <div class="hero__glow" aria-hidden="true"></div>
+        <div class="hero__frame reveal">
+          <div class="arch-ornament" aria-hidden="true">
+            <svg viewBox="0 0 240 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 52C52 52 76 12 120 12C164 12 188 52 228 52" stroke="url(#gGold)" stroke-width="1.2" />
+              <path d="M36 52C68 52 88 24 120 24C152 24 172 52 204 52" stroke="url(#gGold)" stroke-width="0.7" stroke-opacity="0.65" />
+              <circle cx="120" cy="12" r="3" fill="#f1d69c" />
+              <path d="M120 2L123 8L120 14L117 8Z" fill="#d8b26e" />
+              <defs>
+                <linearGradient id="gGold" x1="12" y1="32" x2="228" y2="32" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#8e6a32" stop-opacity="0.1" />
+                  <stop offset="0.5" stop-color="#f1d69c" />
+                  <stop offset="1" stop-color="#8e6a32" stop-opacity="0.1" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <p class="kicker">An Evening of Cheers &amp; Golden Lights</p>
+          <p class="pre-title">Together with their families, invite you to the</p>
+          <h2 class="event-heading gold-text">Cocktail Evening</h2>
+          <div class="couple-lockup">
+            <span>Shubham Mittal</span>
+            <span class="couple-lockup__amp">&amp;</span>
+            <span>Chhavi Garg</span>
+          </div>
+          <div class="rule-gold"></div>
+          <p class="hero__meta" id="hero-date">Date &amp; Time To Be Announced</p>
+          <p class="hero__venue" id="hero-venue">Venue To Be Announced</p>
+          <a class="scroll-hint" href="#evening" aria-label="Scroll to cocktail details">
+            <span>Scroll</span>
+            <i></i>
+          </a>
+        </div>
+      </section>
+
+      <!-- Narrative -->
+      <section class="section reveal" id="evening">
+        <div class="container container--narrow">
+          <p class="kicker">The Toast</p>
+          <h2 class="section-title gold-text">Under the Gilded Lights</h2>
+          <p class="lead">
+            Raise a glass with us as the music rises, the lights shimmer, and two families come together for an
+            unforgettable night of warmth, laughter, and celebration before the wedding day.
+          </p>
+        </div>
+      </section>
+
+      <!-- Countdown (auto-displays if dateISO is configured, otherwise shows awaiting notice) -->
+      <section class="section section--tinted reveal" id="countdown-section">
+        <div class="container container--narrow">
+          <p class="kicker" id="countdown-kicker">Countdown</p>
+          <h2 class="section-title gold-text" id="countdown-title">Until the First Toast</h2>
+          <div class="countdown-grid" id="countdown-grid">
+            <div class="countdown-cell"><strong data-unit="days">--</strong><span>Days</span></div>
+            <div class="countdown-cell"><strong data-unit="hours">--</strong><span>Hours</span></div>
+            <div class="countdown-cell"><strong data-unit="minutes">--</strong><span>Minutes</span></div>
+            <div class="countdown-cell"><strong data-unit="seconds">--</strong><span>Seconds</span></div>
+          </div>
+          <p class="tba-note" id="countdown-note">Exact date and timings will be updated shortly.</p>
+        </div>
+      </section>
+
+      <!-- Dress Code & Highlights -->
+      <section class="section reveal" id="attire">
+        <div class="container container--narrow">
+          <p class="kicker">Dress Code</p>
+          <h2 class="section-title gold-text" id="dress-title">Black &amp; Gold Glamour</h2>
+          <p class="lead" id="dress-copy">
+            Cocktail attire, evening gowns, sharp tailored suits, or metallic Indo-western silhouettes — step into
+            the night dressed to shine.
+          </p>
+          <div class="swatches" aria-label="Evening colour palette">
+            <span style="--sw:#0e0a07" title="Obsidian"></span>
+            <span style="--sw:#d8b26e" title="Champagne Gold"></span>
+            <span style="--sw:#8e6a32" title="Antique Bronze"></span>
+            <span style="--sw:#f5e6c8" title="Warm Ivory"></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Venue & Calendar -->
+      <section class="section section--tinted reveal" id="venue">
+        <div class="container container--narrow">
+          <div class="venue-panel">
+            <p class="kicker">The Venue</p>
+            <h2 class="section-title gold-text" id="venue-name">Venue To Be Announced</h2>
+            <p class="venue-address" id="venue-address">Location &amp; Google Maps directions will be shared soon.</p>
+            <p class="venue-time" id="venue-time">Date &amp; Time To Be Announced</p>
+            <div class="venue-actions" id="venue-actions">
+              <a class="btn btn--gold is-disabled" id="maps-btn" href="#venue" aria-disabled="true">
+                Maps Coming Soon
+              </a>
+              <button class="btn btn--outline" id="ics-btn" type="button" disabled>
+                Calendar Coming Soon
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="footer reveal">
+        <div class="rule-gold rule-gold--short"></div>
+        <p class="footer__names gold-text">Shubham Mittal &amp; Chhavi Garg</p>
+        <p class="footer__date" id="footer-date">Cocktail Evening · Date TBA</p>
+        <p class="footer__note">With love and anticipation, we await you.</p>
+        <div class="footer__links">
+          <a class="btn btn--outline" href="../">← Main Wedding Invite</a>
+          <a class="btn btn--outline" href="../haldi/">View Haldi Invite →</a>
+        </div>
+      </footer>
+    </main>
+
+    <script type="module" src="./cocktail.js"></script>
+  </body>
+</html>

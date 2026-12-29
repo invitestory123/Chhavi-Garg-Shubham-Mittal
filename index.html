@@ -3,36 +3,342 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="theme-color" content="#fbf7ef" />
-    <meta name="description" content="You are warmly invited to celebrate the Haldi ceremony of Shubham Mittal and Chhavi Garg on February 8, 2027 at Albion Farms, Panchkula." />
-    <title>Shubham &amp; Chhavi | Haldi Invitation · Gulistan</title>
+    <meta name="theme-color" content="#160408" />
+    <meta
+      name="description"
+      content="Shubham Mittal & Chhavi Garg — Wedding Invitation. Explore the Wedding, Haldi, and Cocktail festivities."
+    />
+    <title>Shubham Mittal &amp; Chhavi Garg — Wedding Invitation</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@300;400;500;600;700&family=Parisienne&display=swap" rel="stylesheet" />
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>❀</text></svg>" />
-    <link rel="stylesheet" href="src/styles.css" />
-    <link rel="stylesheet" href="src/v2-refinements.css?v=2.1" />
-    <link rel="stylesheet" href="src/v3-atmosphere.css?v=3.2" />
-    <link rel="stylesheet" href="src/v4-refinements.css?v=4.1" />
-    <link rel="stylesheet" href="src/v5-opening-qa.css?v=5.1" />
-  <style>/* former Arabic text slots now hold English */.bismillah,.dua,.rs-dua,.rs-arabic,[lang="ar"],[dir="rtl"]{direction:ltr!important;unicode-bidi:normal!important}</style>
-  <meta name="invitation-design" content="Gulistan" />
-  <link rel="stylesheet" href="../collection-branding.css?v=1" />
-</head>
-  <body class="scroll-locked">
-    <noscript>This invitation needs JavaScript enabled.</noscript>
-    <main id="app"></main>
-    
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Great+Vibes&family=Jost:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🪔</text></svg>"
+    />
+    <link rel="stylesheet" href="./wedding/wedding.css" />
+  </head>
+  <body class="is-locked">
+    <noscript>Please enable JavaScript to view this wedding invitation.</noscript>
 
-    <script src="assets/js/wed-calendar.js"></script>
-    <script type="module" src="src/app-v3.js?v=branding-1"></script>
-    <script src="src/v3-atmosphere.js?v=3" defer></script>
-    <script src="src/v4-refinements.js?v=4" defer></script>
-    <script src="src/v5-opening-guard.js?v=5" defer></script>
-    <footer class="collection-signature collection-signature--garden" aria-label="Gulistan invitation design" style="--signature-ink:#435a48;--signature-paper:#fbf7ef">
-    <span class="collection-signature__rule" aria-hidden="true"></span>
-    <span class="collection-signature__name">Gulistan</span>
-    <span class="collection-signature__line">A garden in celebration</span>
-  </footer>
-</body>
+    <!-- Floating Sound Toggle -->
+    <button class="sound-pill" id="sound-toggle" type="button" aria-label="Toggle music">
+      <span class="sound-pill__icon" aria-hidden="true">♪</span>
+      <span class="sound-pill__text" id="sound-label">Sound</span>
+    </button>
+    <audio id="wedding-music" src="./assets/audio/music.mp3" preload="auto" loop></audio>
+
+    <!-- Split Royal Curtain Gate -->
+    <div class="curtain-gate" id="curtain-gate" role="dialog" aria-modal="true" aria-label="Open wedding invitation">
+      <div class="curtain-panel curtain-panel--left" aria-hidden="true">
+        <div class="curtain-panel__texture"></div>
+        <svg class="curtain-mandala curtain-mandala--left" viewBox="0 0 400 400" fill="none">
+          <circle cx="400" cy="200" r="188" stroke="#d9a441" stroke-width="1" stroke-dasharray="4 6" />
+          <circle cx="400" cy="200" r="154" stroke="#d9a441" stroke-width="1.2" />
+          <circle cx="400" cy="200" r="118" stroke="#f6e2ae" stroke-width="0.8" stroke-dasharray="2 5" />
+          <circle cx="400" cy="200" r="82" stroke="#d9a441" stroke-width="1" />
+          <path d="M400 12 Q310 106 400 200 Q310 294 400 388" stroke="#d9a441" stroke-width="1" />
+          <path d="M400 46 Q270 123 400 200 Q270 277 400 354" stroke="#f6e2ae" stroke-width="0.8" />
+        </svg>
+      </div>
+      <div class="curtain-panel curtain-panel--right" aria-hidden="true">
+        <div class="curtain-panel__texture"></div>
+        <svg class="curtain-mandala curtain-mandala--right" viewBox="0 0 400 400" fill="none">
+          <circle cx="0" cy="200" r="188" stroke="#d9a441" stroke-width="1" stroke-dasharray="4 6" />
+          <circle cx="0" cy="200" r="154" stroke="#d9a441" stroke-width="1.2" />
+          <circle cx="0" cy="200" r="118" stroke="#f6e2ae" stroke-width="0.8" stroke-dasharray="2 5" />
+          <circle cx="0" cy="200" r="82" stroke="#d9a441" stroke-width="1" />
+          <path d="M0 12 Q90 106 0 200 Q90 294 0 388" stroke="#d9a441" stroke-width="1" />
+          <path d="M0 46 Q130 123 0 200 Q130 277 0 354" stroke="#f6e2ae" stroke-width="0.8" />
+        </svg>
+      </div>
+      <div class="curtain-seam" aria-hidden="true"></div>
+
+      <div class="curtain-center">
+        <div class="crest">
+          <span>S</span>
+          <em>♥</em>
+          <span>C</span>
+        </div>
+        <p class="curtain-kicker">॥ श्री गणेशाय नमः ॥</p>
+        <h1 class="curtain-names">Shubham &amp; Chhavi</h1>
+        <p class="curtain-sub">The Wedding Invitation</p>
+        <button class="open-btn" id="open-curtain" type="button">
+          <span>Tap To Open</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Main Royal Wedding Page -->
+    <main class="royal-page" id="top">
+      <!-- Hero Section -->
+      <section class="royal-hero">
+        <div class="royal-hero__backdrop" aria-hidden="true"></div>
+        <div class="royal-arch" aria-hidden="true"></div>
+
+        <!-- Rotating Mandala -->
+        <svg class="hero-mandala" viewBox="0 0 500 500" fill="none" aria-hidden="true">
+          <circle cx="250" cy="250" r="236" stroke="#d9a441" stroke-width="1" stroke-dasharray="3 7" />
+          <circle cx="250" cy="250" r="206" stroke="#d9a441" stroke-width="1.2" />
+          <circle cx="250" cy="250" r="172" stroke="#f6e2ae" stroke-width="0.8" stroke-dasharray="6 4" />
+          <circle cx="250" cy="250" r="134" stroke="#d9a441" stroke-width="1" />
+          <circle cx="250" cy="250" r="96" stroke="#f6e2ae" stroke-width="0.7" />
+          <polygon points="250,18 282,118 382,86 320,174 416,210 326,262 384,348 284,322 250,420 216,322 116,348 174,262 84,210 180,174 118,86 218,118" stroke="#d9a441" stroke-width="0.8" stroke-opacity="0.7" />
+        </svg>
+
+        <!-- Glowing Diyas -->
+        <div class="diya diya--left" aria-hidden="true">
+          <span class="diya__glow"></span>
+          <svg viewBox="0 0 80 80" fill="none">
+            <path d="M40 10C44 19 46 25 40 31C34 25 36 19 40 10Z" fill="#ffd97d" />
+            <path d="M40 17C42.5 22 43.5 26 40 29.5C36.5 26 37.5 22 40 17Z" fill="#fff7d6" />
+            <path d="M16 44C16 57 26 65 40 65C54 65 64 57 64 44C54 49 26 49 16 44Z" fill="url(#diyaGold)" stroke="#f6e2ae" stroke-width="1" />
+            <ellipse cx="40" cy="44" rx="24" ry="5" fill="#9a5c1c" stroke="#f6e2ae" stroke-width="0.8" />
+            <defs>
+              <linearGradient id="diyaGold" x1="16" y1="44" x2="64" y2="65" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#e8c874" />
+                <stop offset="1" stop-color="#8b5519" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="diya diya--right" aria-hidden="true">
+          <span class="diya__glow"></span>
+          <svg viewBox="0 0 80 80" fill="none">
+            <path d="M40 10C44 19 46 25 40 31C34 25 36 19 40 10Z" fill="#ffd97d" />
+            <path d="M40 17C42.5 22 43.5 26 40 29.5C36.5 26 37.5 22 40 17Z" fill="#fff7d6" />
+            <path d="M16 44C16 57 26 65 40 65C54 65 64 57 64 44C54 49 26 49 16 44Z" fill="url(#diyaGoldR)" stroke="#f6e2ae" stroke-width="1" />
+            <ellipse cx="40" cy="44" rx="24" ry="5" fill="#9a5c1c" stroke="#f6e2ae" stroke-width="0.8" />
+            <defs>
+              <linearGradient id="diyaGoldR" x1="16" y1="44" x2="64" y2="65" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#e8c874" />
+                <stop offset="1" stop-color="#8b5519" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+
+        <div class="royal-hero__content">
+          <div class="ganesha-emblem" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none">
+              <circle cx="32" cy="32" r="29" stroke="#d9a441" stroke-width="1" stroke-opacity="0.6" />
+              <path d="M32 13L35 19L42 19L36 24L38 30L32 26L26 30L28 24L22 19L29 19Z" fill="#e8c874" />
+              <path d="M22 37C22 30 26.5 26 32 26C37.5 26 42 30 42 37C42 42 38 45 33 45C30 45 28 47 30 50C31.5 52 35 51 36 49" stroke="#f6e2ae" stroke-width="1.8" stroke-linecap="round" />
+              <path d="M26 35H38" stroke="#d9a441" stroke-width="1.4" stroke-linecap="round" />
+            </svg>
+          </div>
+          <p class="invocation">॥ श्री गणेशाय नमः ॥</p>
+          <p class="hero-kicker">Together with their families</p>
+
+          <div class="hero-names">
+            <div class="hero-person">
+              <span class="hero-name gold-foil">Shubham Mittal</span>
+              <span class="hero-parents" id="groom-parents"></span>
+            </div>
+            <span class="hero-amp">&amp;</span>
+            <div class="hero-person">
+              <span class="hero-name gold-foil">Chhavi Garg</span>
+              <span class="hero-parents" id="bride-parents"></span>
+            </div>
+          </div>
+
+          <p class="hero-invite-line">
+            request the honour of your presence as two souls become one in love, blessings, and celebration
+          </p>
+
+          <div class="hero-badge" id="wedding-hero-badge">
+            <span id="wedding-date-pill">Wedding Date &amp; Muhurat · To Be Announced</span>
+          </div>
+
+          <a class="hero-scroll" href="#festivities" aria-label="Scroll to wedding festivities">
+            <span>Explore Celebrations</span>
+            <i></i>
+          </a>
+        </div>
+      </section>
+
+      <!-- Wedding Message & Countdown -->
+      <section class="royal-section royal-message reveal" id="blessing">
+        <div class="royal-container royal-container--narrow">
+          <div class="ornate-card">
+            <p class="section-eyebrow">Shubh Vivah</p>
+            <h2 class="section-heading gold-foil">A Royal Union in Celebration</h2>
+            <p class="section-lead">
+              With the blessings of elders and the warmth of family and friends, join us as we begin a lifetime of
+              togetherness. Select any celebration below to open its dedicated invitation.
+            </p>
+            <div class="wedding-countdown" id="wedding-countdown" hidden>
+              <div class="wc-box"><strong data-wunit="days">00</strong><span>Days</span></div>
+              <div class="wc-box"><strong data-wunit="hours">00</strong><span>Hours</span></div>
+              <div class="wc-box"><strong data-wunit="minutes">00</strong><span>Minutes</span></div>
+              <div class="wc-box"><strong data-wunit="seconds">00</strong><span>Seconds</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Selectable Festivities Carousel (Sub-Invites) -->
+      <section class="royal-section festivities-section reveal" id="festivities">
+        <div class="festivities-petals" aria-hidden="true"></div>
+        <div class="royal-container">
+          <p class="festivities-eyebrow">Swipe Through The Celebrations</p>
+          <h2 class="festivities-heading">Wedding Festivities</h2>
+
+          <div class="deck-shell">
+            <button class="deck-arrow deck-arrow--prev" id="deck-prev" type="button" aria-label="Previous celebration">
+              ‹
+            </button>
+
+            <div class="deck-stage" id="deck-stage" role="region" aria-label="Selectable celebration invitations">
+              <!-- Card 1: Haldi (Bahaar / Gulistan) -->
+              <article
+                class="fn-card fn-card--haldi is-active"
+                data-index="0"
+                data-href="./haldi/"
+                tabindex="0"
+                role="link"
+                aria-label="Open Haldi invitation for Shubham Mittal and Chhavi Garg"
+              >
+                <div class="fn-card__media">
+                  <img src="./assets/images/venue-garden-v4.webp" alt="Haldi celebration garden" loading="lazy" />
+                  <div class="fn-card__scrim"></div>
+                  <div class="fn-card__badge" aria-hidden="true">
+                    <svg viewBox="0 0 64 64" fill="none">
+                      <circle cx="24" cy="23" r="4" fill="#f3a73b" stroke="#e47b1e" stroke-width="1.5" />
+                      <circle cx="40" cy="23" r="4" fill="#f3a73b" stroke="#e47b1e" stroke-width="1.5" />
+                      <circle cx="32" cy="18" r="2.5" fill="#d7aaa7" />
+                      <path d="M18 33C18 42.5 24 49 32 49C40 49 46 42.5 46 33H18Z" fill="#f4b63f" stroke="#c9741c" stroke-width="2" />
+                      <ellipse cx="32" cy="33" rx="14" ry="3.5" fill="#ffe28a" stroke="#c9741c" stroke-width="1.5" />
+                    </svg>
+                  </div>
+                </div>
+                <div class="fn-card__body">
+                  <p class="fn-card__meta">MON · 8 FEB 2027 · 12:00 PM</p>
+                  <h3 class="fn-card__title">Haldi</h3>
+                  <p class="fn-card__venue">Albion Farms, Panchkula</p>
+                  <div class="fn-card__dress">
+                    <span class="fn-card__swatch fn-card__swatch--haldi" aria-hidden="true"></span>
+                    <div>
+                      <small>DRESS CODE</small>
+                      <strong>Yellow &amp; Botanical</strong>
+                    </div>
+                  </div>
+                  <span class="fn-card__cta">Open Haldi Invite ↗</span>
+                </div>
+              </article>
+
+              <!-- Card 2: Cocktail (Gilded Hall) -->
+              <article
+                class="fn-card fn-card--cocktail"
+                data-index="1"
+                data-href="./cocktail/"
+                tabindex="0"
+                role="link"
+                aria-label="Open Cocktail Evening invitation for Shubham Mittal and Chhavi Garg"
+              >
+                <div class="fn-card__media fn-card__media--cocktail">
+                  <div class="cocktail-art" aria-hidden="true">
+                    <span class="cocktail-art__rays"></span>
+                    <svg class="cocktail-art__arch" viewBox="0 0 260 180" fill="none">
+                      <path d="M30 175V92C30 42 75 14 130 14C185 14 230 42 230 92V175" stroke="#d8b26e" stroke-width="1.2" stroke-opacity="0.65" />
+                      <path d="M52 175V98C52 56 86 32 130 32C174 32 208 56 208 98V175" stroke="#f4dca6" stroke-width="0.8" stroke-opacity="0.4" />
+                    </svg>
+                  </div>
+                  <div class="fn-card__scrim fn-card__scrim--dark"></div>
+                  <div class="fn-card__badge fn-card__badge--dark" aria-hidden="true">
+                    <svg viewBox="0 0 64 64" fill="none">
+                      <path d="M20 18H44L32 34L20 18Z" stroke="#f4dca6" stroke-width="2" fill="rgba(216,178,110,0.22)" />
+                      <path d="M32 34V47M25 47H39" stroke="#f4dca6" stroke-width="2" stroke-linecap="round" />
+                      <circle cx="38" cy="14" r="2" fill="#f4dca6" />
+                      <circle cx="44" cy="12" r="1.5" fill="#d8b26e" />
+                    </svg>
+                  </div>
+                </div>
+                <div class="fn-card__body fn-card__body--dark">
+                  <p class="fn-card__meta" id="cocktail-card-meta">DATE &amp; TIME · TO BE ANNOUNCED</p>
+                  <h3 class="fn-card__title">Cocktail</h3>
+                  <p class="fn-card__venue" id="cocktail-card-venue">Venue To Be Announced</p>
+                  <div class="fn-card__dress fn-card__dress--dark">
+                    <span class="fn-card__swatch fn-card__swatch--cocktail" aria-hidden="true"></span>
+                    <div>
+                      <small>DRESS CODE</small>
+                      <strong>Black &amp; Gold Glam</strong>
+                    </div>
+                  </div>
+                  <span class="fn-card__cta fn-card__cta--dark">Open Cocktail Invite ↗</span>
+                </div>
+              </article>
+            </div>
+
+            <button class="deck-arrow deck-arrow--next" id="deck-next" type="button" aria-label="Next celebration">
+              ›
+            </button>
+          </div>
+
+          <div class="deck-dots" id="deck-dots" aria-label="Choose celebration card">
+            <button type="button" class="is-active" data-dot="0" aria-label="Select Haldi card"></button>
+            <button type="button" data-dot="1" aria-label="Select Cocktail card"></button>
+          </div>
+
+          <p class="deck-hint">&lt; &gt; Swipe or tap a celebration to open its invite</p>
+        </div>
+      </section>
+
+      <!-- Main Wedding Venue & Calendar -->
+      <section class="royal-section royal-venue reveal" id="venue">
+        <div class="royal-container royal-container--narrow">
+          <p class="section-eyebrow">The Wedding Venue</p>
+          <h2 class="section-heading gold-foil" id="wedding-venue-name">Venue To Be Announced</h2>
+          <p class="venue-sub" id="wedding-venue-address">
+            Wedding venue address and Google Maps directions will be updated shortly.
+          </p>
+          <p class="venue-timing" id="wedding-venue-timing">Date &amp; Muhurat · To Be Announced</p>
+
+          <div class="venue-cta-group">
+            <a class="gold-btn is-disabled" id="wedding-maps-btn" href="#venue" aria-disabled="true">
+              Get Directions (Soon)
+            </a>
+            <div class="cal-row">
+              <a class="outline-btn is-disabled" id="wedding-gcal-btn" href="#venue" aria-disabled="true">
+                Google Cal
+              </a>
+              <button class="outline-btn" id="wedding-ics-btn" type="button" disabled>
+                Apple / ICS
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Royal Footer -->
+      <footer class="royal-footer">
+        <div class="royal-footer__bg" aria-hidden="true"></div>
+        <div class="marquee-wrap" aria-hidden="true">
+          <div class="marquee-track">
+            <span>#ShubhamWedsChhavi ✦ Haldi 8 Feb 2027 ✦ Two Souls, One Forever ✦ #ShubhamWedsChhavi ✦ Haldi 8 Feb 2027 ✦ Two Souls, One Forever ✦ </span>
+            <span>#ShubhamWedsChhavi ✦ Haldi 8 Feb 2027 ✦ Two Souls, One Forever ✦ #ShubhamWedsChhavi ✦ Haldi 8 Feb 2027 ✦ Two Souls, One Forever ✦ </span>
+          </div>
+        </div>
+
+        <div class="watermark-names" aria-hidden="true">Shubham ♥ Chhavi</div>
+
+        <div class="royal-footer__content reveal">
+          <p class="footer-script gold-foil">We can't wait to celebrate with you</p>
+          <p class="footer-families">With love, the Mittal &amp; Garg families</p>
+          <div class="hairline-gold"></div>
+          <p class="footer-tag">#ShubhamWedsChhavi</p>
+          <div class="footer-quicklinks">
+            <a href="./haldi/">Haldi Invite</a>
+            <span>·</span>
+            <a href="./cocktail/">Cocktail Invite</a>
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <script type="module" src="./wedding/wedding.js"></script>
+  </body>
 </html>
