@@ -158,7 +158,7 @@ export const weddingConfig = {
     "gallery": false,
     "countdown": true,
     "timeline": false,
-    "venue": true,
+    "venue": false,
     "dressCode": false,
     "preWeddingEvents": true,
     "gifts": true,
