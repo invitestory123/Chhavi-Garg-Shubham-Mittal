@@ -16,6 +16,13 @@
       image.loading = 'lazy'; image.decoding = 'async';
       figure.append(image); card.prepend(figure);
     }
+    const eventGrid = document.querySelector('.event-grid');
+    if (eventGrid) {
+      const section = eventGrid.closest('section');
+      section?.querySelectorAll('.section-kicker, h2').forEach(el => {
+        if (!el.textContent?.trim()) el.remove();
+      });
+    }
   }
   enhance();
   const root = document.querySelector('#app');
